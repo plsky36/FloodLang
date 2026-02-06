@@ -105,4 +105,5 @@ Commercial use is not permitted without explicit authorization.
 
 ## 📖 Citation
 If you use FloodLang or the FloodLoc-Four framework in your research, please cite:
-...
+**FloodLang and FloodLoc-Four: A Bilingual Dataset and Fine-Grained Multilevel Framework for Flood-Related Geospatial Information Understanding**
+
