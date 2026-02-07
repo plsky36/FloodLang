@@ -37,6 +37,7 @@ FloodLang is annotated according to the **FloodLoc-Four** framework, which decom
   - Emotion/Retweet/Wishes
   - General News Report
   - Irrelevant
+
 Only when level 1 is marked as "Valid Disaster Report" will the process continue to proceed to the next level.
 
 ### Level 2: Location Span Extraction
